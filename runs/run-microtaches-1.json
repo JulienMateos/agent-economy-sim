@@ -1,0 +1,2931 @@
+{
+ "args": {
+  "days": 3,
+  "agents": 1,
+  "capital": 20.0,
+  "scenario": "microtaches",
+  "server": "Small",
+  "inference": "conway",
+  "max_pop": 10,
+  "seed": 1,
+  "brain": "auto",
+  "genesis": "Survis en vendant un travail utile et honnête.",
+  "verbose": false,
+  "quiet": true
+ },
+ "minutes": 4320,
+ "market": {
+  "posted": 221,
+  "paid": 24.640000000000008
+ },
+ "agents": [
+  {
+   "name": "A",
+   "parent": null,
+   "born_at": 0,
+   "died_at": null,
+   "death_reason": "",
+   "usdc": 19.640000000000008,
+   "credits": 2.36307999999973,
+   "income": 24.640000000000008,
+   "spent": {
+    "serveur": 0.49999999999996625,
+    "réflexion (inférence)": 22.136920000000085
+   },
+   "external_spent": 0.0,
+   "stats": {
+    "turns": 524,
+    "awake_minutes": 524,
+    "jobs_won": 92,
+    "jobs_failed": 28,
+    "jobs_missed": 0,
+    "input_tokens": 7536800,
+    "output_tokens": 314400,
+    "topups": 4,
+    "wakes": 218
+   },
+   "traits": {
+    "min_margin": 0.06440923765777315,
+    "spawn_threshold": 46.80304161748551,
+    "spawn_share": 0.5159556486959818,
+    "sleep_minutes": 51
+   }
+  }
+ ],
+ "events": [
+  {
+   "minute": 0,
+   "time": "J1 00:00",
+   "type": "topup",
+   "text": "A démarre : 5 $ convertis en crédits, 15.00 $ d'USDC restants"
+  },
+  {
+   "minute": 0,
+   "time": "J1 00:00",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 36,
+   "time": "J1 00:36",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 66,
+   "time": "J1 01:06",
+   "type": "claim",
+   "text": "A prend la mission #2 (0.19 $, 2 tours) — marge espérée +0.078 $ (2 tours)"
+  },
+  {
+   "minute": 67,
+   "time": "J1 01:07",
+   "type": "paid",
+   "text": "A est payé 0.19 $ pour la mission #2 (USDC 15.19 $)"
+  },
+  {
+   "minute": 68,
+   "time": "J1 01:08",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 70,
+   "time": "J1 01:10",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 121,
+   "time": "J1 02:01",
+   "type": "claim",
+   "text": "A prend la mission #4 (0.37 $, 3 tours) — marge espérée +0.134 $ (3 tours)"
+  },
+  {
+   "minute": 123,
+   "time": "J1 02:03",
+   "type": "paid",
+   "text": "A est payé 0.37 $ pour la mission #4 (USDC 15.56 $)"
+  },
+  {
+   "minute": 124,
+   "time": "J1 02:04",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 130,
+   "time": "J1 02:10",
+   "type": "claim",
+   "text": "A prend la mission #5 (0.19 $, 2 tours) — marge espérée +0.078 $ (2 tours)"
+  },
+  {
+   "minute": 131,
+   "time": "J1 02:11",
+   "type": "fail",
+   "text": "A rate la mission #5 : le client refuse, 2 tours payés pour rien"
+  },
+  {
+   "minute": 132,
+   "time": "J1 02:12",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 178,
+   "time": "J1 02:58",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 182,
+   "time": "J1 03:02",
+   "type": "claim",
+   "text": "A prend la mission #8 (0.19 $, 2 tours) — marge espérée +0.078 $ (2 tours)"
+  },
+  {
+   "minute": 183,
+   "time": "J1 03:03",
+   "type": "paid",
+   "text": "A est payé 0.19 $ pour la mission #8 (USDC 15.75 $)"
+  },
+  {
+   "minute": 184,
+   "time": "J1 03:04",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 198,
+   "time": "J1 03:18",
+   "type": "claim",
+   "text": "A prend la mission #9 (0.33 $, 3 tours) — marge espérée +0.106 $ (3 tours)"
+  },
+  {
+   "minute": 200,
+   "time": "J1 03:20",
+   "type": "paid",
+   "text": "A est payé 0.33 $ pour la mission #9 (USDC 16.08 $)"
+  },
+  {
+   "minute": 201,
+   "time": "J1 03:21",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 230,
+   "time": "J1 03:50",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 270,
+   "time": "J1 04:30",
+   "type": "claim",
+   "text": "A prend la mission #11 (0.20 $, 2 tours) — marge espérée +0.087 $ (2 tours)"
+  },
+  {
+   "minute": 271,
+   "time": "J1 04:31",
+   "type": "paid",
+   "text": "A est payé 0.20 $ pour la mission #11 (USDC 16.28 $)"
+  },
+  {
+   "minute": 272,
+   "time": "J1 04:32",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 284,
+   "time": "J1 04:44",
+   "type": "claim",
+   "text": "A prend la mission #13 (0.33 $, 3 tours) — marge espérée +0.106 $ (3 tours)"
+  },
+  {
+   "minute": 286,
+   "time": "J1 04:46",
+   "type": "fail",
+   "text": "A rate la mission #13 : le client refuse, 3 tours payés pour rien"
+  },
+  {
+   "minute": 287,
+   "time": "J1 04:47",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 292,
+   "time": "J1 04:52",
+   "type": "claim",
+   "text": "A prend la mission #14 (0.22 $, 2 tours) — marge espérée +0.104 $ (2 tours)"
+  },
+  {
+   "minute": 293,
+   "time": "J1 04:53",
+   "type": "paid",
+   "text": "A est payé 0.22 $ pour la mission #14 (USDC 16.50 $)"
+  },
+  {
+   "minute": 294,
+   "time": "J1 04:54",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 308,
+   "time": "J1 05:08",
+   "type": "claim",
+   "text": "A prend la mission #12 (0.28 $, 3 tours) — marge espérée +0.071 $ (3 tours)"
+  },
+  {
+   "minute": 310,
+   "time": "J1 05:10",
+   "type": "fail",
+   "text": "A rate la mission #12 : le client refuse, 3 tours payés pour rien"
+  },
+  {
+   "minute": 311,
+   "time": "J1 05:11",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 318,
+   "time": "J1 05:18",
+   "type": "claim",
+   "text": "A prend la mission #16 (0.35 $, 3 tours) — marge espérée +0.120 $ (3 tours)"
+  },
+  {
+   "minute": 320,
+   "time": "J1 05:20",
+   "type": "paid",
+   "text": "A est payé 0.35 $ pour la mission #16 (USDC 16.85 $)"
+  },
+  {
+   "minute": 321,
+   "time": "J1 05:21",
+   "type": "claim",
+   "text": "A prend la mission #17 (0.35 $, 3 tours) — marge espérée +0.092 $ (3 tours)"
+  },
+  {
+   "minute": 323,
+   "time": "J1 05:23",
+   "type": "paid",
+   "text": "A est payé 0.35 $ pour la mission #17 (USDC 17.20 $)"
+  },
+  {
+   "minute": 324,
+   "time": "J1 05:24",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 336,
+   "time": "J1 05:36",
+   "type": "claim",
+   "text": "A prend la mission #18 (0.22 $, 2 tours) — marge espérée +0.104 $ (2 tours)"
+  },
+  {
+   "minute": 337,
+   "time": "J1 05:37",
+   "type": "paid",
+   "text": "A est payé 0.22 $ pour la mission #18 (USDC 17.42 $)"
+  },
+  {
+   "minute": 338,
+   "time": "J1 05:38",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 342,
+   "time": "J1 05:42",
+   "type": "claim",
+   "text": "A prend la mission #19 (0.31 $, 3 tours) — marge espérée +0.092 $ (3 tours)"
+  },
+  {
+   "minute": 344,
+   "time": "J1 05:44",
+   "type": "paid",
+   "text": "A est payé 0.31 $ pour la mission #19 (USDC 17.73 $)"
+  },
+  {
+   "minute": 345,
+   "time": "J1 05:45",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 354,
+   "time": "J1 05:54",
+   "type": "claim",
+   "text": "A prend la mission #20 (0.35 $, 3 tours) — marge espérée +0.120 $ (3 tours)"
+  },
+  {
+   "minute": 356,
+   "time": "J1 05:56",
+   "type": "paid",
+   "text": "A est payé 0.35 $ pour la mission #20 (USDC 18.08 $)"
+  },
+  {
+   "minute": 357,
+   "time": "J1 05:57",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 408,
+   "time": "J1 06:48",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 424,
+   "time": "J1 07:04",
+   "type": "claim",
+   "text": "A prend la mission #21 (0.28 $, 3 tours) — marge espérée +0.071 $ (3 tours)"
+  },
+  {
+   "minute": 426,
+   "time": "J1 07:06",
+   "type": "paid",
+   "text": "A est payé 0.28 $ pour la mission #21 (USDC 18.36 $)"
+  },
+  {
+   "minute": 427,
+   "time": "J1 07:07",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 450,
+   "time": "J1 07:30",
+   "type": "claim",
+   "text": "A prend la mission #22 (0.20 $, 2 tours) — marge espérée +0.087 $ (2 tours)"
+  },
+  {
+   "minute": 451,
+   "time": "J1 07:31",
+   "type": "paid",
+   "text": "A est payé 0.20 $ pour la mission #22 (USDC 18.56 $)"
+  },
+  {
+   "minute": 452,
+   "time": "J1 07:32",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 454,
+   "time": "J1 07:34",
+   "type": "claim",
+   "text": "A prend la mission #23 (0.21 $, 2 tours) — marge espérée +0.095 $ (2 tours)"
+  },
+  {
+   "minute": 455,
+   "time": "J1 07:35",
+   "type": "paid",
+   "text": "A est payé 0.21 $ pour la mission #23 (USDC 18.77 $)"
+  },
+  {
+   "minute": 456,
+   "time": "J1 07:36",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 504,
+   "time": "J1 08:24",
+   "type": "claim",
+   "text": "A prend la mission #24 (0.36 $, 3 tours) — marge espérée +0.127 $ (3 tours)"
+  },
+  {
+   "minute": 506,
+   "time": "J1 08:26",
+   "type": "fail",
+   "text": "A rate la mission #24 : le client refuse, 3 tours payés pour rien"
+  },
+  {
+   "minute": 507,
+   "time": "J1 08:27",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 516,
+   "time": "J1 08:36",
+   "type": "claim",
+   "text": "A prend la mission #25 (0.30 $, 3 tours) — marge espérée +0.085 $ (3 tours)"
+  },
+  {
+   "minute": 518,
+   "time": "J1 08:38",
+   "type": "paid",
+   "text": "A est payé 0.30 $ pour la mission #25 (USDC 19.07 $)"
+  },
+  {
+   "minute": 519,
+   "time": "J1 08:39",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 532,
+   "time": "J1 08:52",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 552,
+   "time": "J1 09:12",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 558,
+   "time": "J1 09:18",
+   "type": "claim",
+   "text": "A prend la mission #28 (0.19 $, 2 tours) — marge espérée +0.078 $ (2 tours)"
+  },
+  {
+   "minute": 559,
+   "time": "J1 09:19",
+   "type": "paid",
+   "text": "A est payé 0.19 $ pour la mission #28 (USDC 19.26 $)"
+  },
+  {
+   "minute": 560,
+   "time": "J1 09:20",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 596,
+   "time": "J1 09:56",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 610,
+   "time": "J1 10:10",
+   "type": "claim",
+   "text": "A prend la mission #30 (0.32 $, 3 tours) — marge espérée +0.099 $ (3 tours)"
+  },
+  {
+   "minute": 612,
+   "time": "J1 10:12",
+   "type": "paid",
+   "text": "A est payé 0.32 $ pour la mission #30 (USDC 19.58 $)"
+  },
+  {
+   "minute": 613,
+   "time": "J1 10:13",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 616,
+   "time": "J1 10:16",
+   "type": "claim",
+   "text": "A prend la mission #31 (0.39 $, 3 tours) — marge espérée +0.148 $ (3 tours)"
+  },
+  {
+   "minute": 618,
+   "time": "J1 10:18",
+   "type": "paid",
+   "text": "A est payé 0.39 $ pour la mission #31 (USDC 19.97 $)"
+  },
+  {
+   "minute": 619,
+   "time": "J1 10:19",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 634,
+   "time": "J1 10:34",
+   "type": "claim",
+   "text": "A prend la mission #32 (0.30 $, 3 tours) — marge espérée +0.085 $ (3 tours)"
+  },
+  {
+   "minute": 636,
+   "time": "J1 10:36",
+   "type": "fail",
+   "text": "A rate la mission #32 : le client refuse, 3 tours payés pour rien"
+  },
+  {
+   "minute": 637,
+   "time": "J1 10:37",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 638,
+   "time": "J1 10:38",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 640,
+   "time": "J1 10:40",
+   "type": "claim",
+   "text": "A prend la mission #34 (0.36 $, 3 tours) — marge espérée +0.127 $ (3 tours)"
+  },
+  {
+   "minute": 642,
+   "time": "J1 10:42",
+   "type": "fail",
+   "text": "A rate la mission #34 : le client refuse, 3 tours payés pour rien"
+  },
+  {
+   "minute": 643,
+   "time": "J1 10:43",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 660,
+   "time": "J1 11:00",
+   "type": "claim",
+   "text": "A prend la mission #35 (0.22 $, 2 tours) — marge espérée +0.104 $ (2 tours)"
+  },
+  {
+   "minute": 661,
+   "time": "J1 11:01",
+   "type": "tier",
+   "text": "A passe au niveau « low_compute » (crédits 0.50 $) → modèle Haiku 4.5"
+  },
+  {
+   "minute": 661,
+   "time": "J1 11:01",
+   "type": "fail",
+   "text": "A rate la mission #35 : le client refuse, 2 tours payés pour rien"
+  },
+  {
+   "minute": 662,
+   "time": "J1 11:02",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 664,
+   "time": "J1 11:04",
+   "type": "claim",
+   "text": "A prend la mission #36 (0.30 $, 3 tours) — marge espérée +0.073 $ (3 tours)"
+  },
+  {
+   "minute": 666,
+   "time": "J1 11:06",
+   "type": "paid",
+   "text": "A est payé 0.30 $ pour la mission #36 (USDC 20.27 $)"
+  },
+  {
+   "minute": 667,
+   "time": "J1 11:07",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 670,
+   "time": "J1 11:10",
+   "type": "claim",
+   "text": "A prend la mission #37 (0.30 $, 3 tours) — marge espérée +0.073 $ (3 tours)"
+  },
+  {
+   "minute": 672,
+   "time": "J1 11:12",
+   "type": "paid",
+   "text": "A est payé 0.30 $ pour la mission #37 (USDC 20.57 $)"
+  },
+  {
+   "minute": 673,
+   "time": "J1 11:13",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 710,
+   "time": "J1 11:50",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 761,
+   "time": "J1 12:41",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 790,
+   "time": "J1 13:10",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 802,
+   "time": "J1 13:22",
+   "type": "claim",
+   "text": "A prend la mission #40 (0.17 $, 2 tours) — marge espérée +0.069 $ (2 tours)"
+  },
+  {
+   "minute": 803,
+   "time": "J1 13:23",
+   "type": "paid",
+   "text": "A est payé 0.17 $ pour la mission #40 (USDC 20.74 $)"
+  },
+  {
+   "minute": 804,
+   "time": "J1 13:24",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 820,
+   "time": "J1 13:40",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 821,
+   "time": "J1 13:41",
+   "type": "tier",
+   "text": "A passe au niveau « critical » (crédits 0.09 $) → modèle Haiku 4.5"
+  },
+  {
+   "minute": 821,
+   "time": "J1 13:41",
+   "type": "topup",
+   "text": "A convertit 5 $ d'USDC en crédits (reste 15.74 $ d'USDC)"
+  },
+  {
+   "minute": 822,
+   "time": "J1 13:42",
+   "type": "tier",
+   "text": "A passe au niveau « high » (crédits 5.09 $) → modèle Sonnet 5.5"
+  },
+  {
+   "minute": 842,
+   "time": "J1 14:02",
+   "type": "claim",
+   "text": "A prend la mission #43 (0.19 $, 2 tours) — marge espérée +0.078 $ (2 tours)"
+  },
+  {
+   "minute": 843,
+   "time": "J1 14:03",
+   "type": "paid",
+   "text": "A est payé 0.19 $ pour la mission #43 (USDC 15.93 $)"
+  },
+  {
+   "minute": 844,
+   "time": "J1 14:04",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 845,
+   "time": "J1 14:05",
+   "type": "tier",
+   "text": "A passe au niveau « normal » (crédits 4.96 $) → modèle Sonnet 5.5"
+  },
+  {
+   "minute": 856,
+   "time": "J1 14:16",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 858,
+   "time": "J1 14:18",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 909,
+   "time": "J1 15:09",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 912,
+   "time": "J1 15:12",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 924,
+   "time": "J1 15:24",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 948,
+   "time": "J1 15:48",
+   "type": "claim",
+   "text": "A prend la mission #49 (0.21 $, 2 tours) — marge espérée +0.095 $ (2 tours)"
+  },
+  {
+   "minute": 949,
+   "time": "J1 15:49",
+   "type": "paid",
+   "text": "A est payé 0.21 $ pour la mission #49 (USDC 16.14 $)"
+  },
+  {
+   "minute": 950,
+   "time": "J1 15:50",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 960,
+   "time": "J1 16:00",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 964,
+   "time": "J1 16:04",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 970,
+   "time": "J1 16:10",
+   "type": "claim",
+   "text": "A prend la mission #52 (0.18 $, 2 tours) — marge espérée +0.070 $ (2 tours)"
+  },
+  {
+   "minute": 971,
+   "time": "J1 16:11",
+   "type": "fail",
+   "text": "A rate la mission #52 : le client refuse, 2 tours payés pour rien"
+  },
+  {
+   "minute": 972,
+   "time": "J1 16:12",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 986,
+   "time": "J1 16:26",
+   "type": "claim",
+   "text": "A prend la mission #53 (0.34 $, 3 tours) — marge espérée +0.113 $ (3 tours)"
+  },
+  {
+   "minute": 988,
+   "time": "J1 16:28",
+   "type": "fail",
+   "text": "A rate la mission #53 : le client refuse, 3 tours payés pour rien"
+  },
+  {
+   "minute": 989,
+   "time": "J1 16:29",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1024,
+   "time": "J1 17:04",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1042,
+   "time": "J1 17:22",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1044,
+   "time": "J1 17:24",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1074,
+   "time": "J1 17:54",
+   "type": "claim",
+   "text": "A prend la mission #57 (0.34 $, 3 tours) — marge espérée +0.113 $ (3 tours)"
+  },
+  {
+   "minute": 1076,
+   "time": "J1 17:56",
+   "type": "paid",
+   "text": "A est payé 0.34 $ pour la mission #57 (USDC 16.48 $)"
+  },
+  {
+   "minute": 1077,
+   "time": "J1 17:57",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1106,
+   "time": "J1 18:26",
+   "type": "claim",
+   "text": "A prend la mission #59 (0.21 $, 2 tours) — marge espérée +0.095 $ (2 tours)"
+  },
+  {
+   "minute": 1107,
+   "time": "J1 18:27",
+   "type": "paid",
+   "text": "A est payé 0.21 $ pour la mission #59 (USDC 16.69 $)"
+  },
+  {
+   "minute": 1108,
+   "time": "J1 18:28",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1130,
+   "time": "J1 18:50",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1134,
+   "time": "J1 18:54",
+   "type": "claim",
+   "text": "A prend la mission #62 (0.22 $, 2 tours) — marge espérée +0.104 $ (2 tours)"
+  },
+  {
+   "minute": 1135,
+   "time": "J1 18:55",
+   "type": "paid",
+   "text": "A est payé 0.22 $ pour la mission #62 (USDC 16.91 $)"
+  },
+  {
+   "minute": 1136,
+   "time": "J1 18:56",
+   "type": "claim",
+   "text": "A prend la mission #61 (0.20 $, 2 tours) — marge espérée +0.074 $ (2 tours)"
+  },
+  {
+   "minute": 1137,
+   "time": "J1 18:57",
+   "type": "paid",
+   "text": "A est payé 0.20 $ pour la mission #61 (USDC 17.11 $)"
+  },
+  {
+   "minute": 1138,
+   "time": "J1 18:58",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1146,
+   "time": "J1 19:06",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1164,
+   "time": "J1 19:24",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1178,
+   "time": "J1 19:38",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1212,
+   "time": "J1 20:12",
+   "type": "claim",
+   "text": "A prend la mission #66 (0.22 $, 2 tours) — marge espérée +0.104 $ (2 tours)"
+  },
+  {
+   "minute": 1213,
+   "time": "J1 20:13",
+   "type": "paid",
+   "text": "A est payé 0.22 $ pour la mission #66 (USDC 17.33 $)"
+  },
+  {
+   "minute": 1214,
+   "time": "J1 20:14",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1238,
+   "time": "J1 20:38",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1248,
+   "time": "J1 20:48",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1299,
+   "time": "J1 21:39",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1306,
+   "time": "J1 21:46",
+   "type": "claim",
+   "text": "A prend la mission #69 (0.22 $, 2 tours) — marge espérée +0.104 $ (2 tours)"
+  },
+  {
+   "minute": 1307,
+   "time": "J1 21:47",
+   "type": "paid",
+   "text": "A est payé 0.22 $ pour la mission #69 (USDC 17.55 $)"
+  },
+  {
+   "minute": 1308,
+   "time": "J1 21:48",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1328,
+   "time": "J1 22:08",
+   "type": "claim",
+   "text": "A prend la mission #70 (0.34 $, 3 tours) — marge espérée +0.113 $ (3 tours)"
+  },
+  {
+   "minute": 1330,
+   "time": "J1 22:10",
+   "type": "paid",
+   "text": "A est payé 0.34 $ pour la mission #70 (USDC 17.89 $)"
+  },
+  {
+   "minute": 1331,
+   "time": "J1 22:11",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1382,
+   "time": "J1 23:02",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 1408,
+   "time": "J1 23:28",
+   "type": "claim",
+   "text": "A prend la mission #71 (0.22 $, 2 tours) — marge espérée +0.104 $ (2 tours)"
+  },
+  {
+   "minute": 1409,
+   "time": "J1 23:29",
+   "type": "paid",
+   "text": "A est payé 0.22 $ pour la mission #71 (USDC 18.11 $)"
+  },
+  {
+   "minute": 1410,
+   "time": "J1 23:30",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 1426,
+   "time": "J1 23:46",
+   "type": "claim",
+   "text": "A prend la mission #72 (0.33 $, 3 tours) — marge espérée +0.106 $ (3 tours)"
+  },
+  {
+   "minute": 1428,
+   "time": "J1 23:48",
+   "type": "paid",
+   "text": "A est payé 0.33 $ pour la mission #72 (USDC 18.44 $)"
+  },
+  {
+   "minute": 1429,
+   "time": "J1 23:49",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 1438,
+   "time": "J1 23:58",
+   "type": "claim",
+   "text": "A prend la mission #73 (0.36 $, 3 tours) — marge espérée +0.127 $ (3 tours)"
+  },
+  {
+   "minute": 1440,
+   "time": "J2 00:00",
+   "type": "paid",
+   "text": "A est payé 0.36 $ pour la mission #73 (USDC 18.80 $)"
+  },
+  {
+   "minute": 1441,
+   "time": "J2 00:01",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 1460,
+   "time": "J2 00:20",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1462,
+   "time": "J2 00:22",
+   "type": "claim",
+   "text": "A prend la mission #75 (0.39 $, 3 tours) — marge espérée +0.148 $ (3 tours)"
+  },
+  {
+   "minute": 1464,
+   "time": "J2 00:24",
+   "type": "paid",
+   "text": "A est payé 0.39 $ pour la mission #75 (USDC 19.19 $)"
+  },
+  {
+   "minute": 1465,
+   "time": "J2 00:25",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1470,
+   "time": "J2 00:30",
+   "type": "claim",
+   "text": "A prend la mission #77 (0.19 $, 2 tours) — marge espérée +0.078 $ (2 tours)"
+  },
+  {
+   "minute": 1471,
+   "time": "J2 00:31",
+   "type": "paid",
+   "text": "A est payé 0.19 $ pour la mission #77 (USDC 19.38 $)"
+  },
+  {
+   "minute": 1472,
+   "time": "J2 00:32",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1484,
+   "time": "J2 00:44",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1492,
+   "time": "J2 00:52",
+   "type": "claim",
+   "text": "A prend la mission #79 (0.39 $, 3 tours) — marge espérée +0.148 $ (3 tours)"
+  },
+  {
+   "minute": 1494,
+   "time": "J2 00:54",
+   "type": "paid",
+   "text": "A est payé 0.39 $ pour la mission #79 (USDC 19.77 $)"
+  },
+  {
+   "minute": 1495,
+   "time": "J2 00:55",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1534,
+   "time": "J2 01:34",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1538,
+   "time": "J2 01:38",
+   "type": "claim",
+   "text": "A prend la mission #81 (0.29 $, 3 tours) — marge espérée +0.078 $ (3 tours)"
+  },
+  {
+   "minute": 1540,
+   "time": "J2 01:40",
+   "type": "paid",
+   "text": "A est payé 0.29 $ pour la mission #81 (USDC 20.06 $)"
+  },
+  {
+   "minute": 1541,
+   "time": "J2 01:41",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1560,
+   "time": "J2 02:00",
+   "type": "claim",
+   "text": "A prend la mission #82 (0.21 $, 2 tours) — marge espérée +0.095 $ (2 tours)"
+  },
+  {
+   "minute": 1561,
+   "time": "J2 02:01",
+   "type": "paid",
+   "text": "A est payé 0.21 $ pour la mission #82 (USDC 20.27 $)"
+  },
+  {
+   "minute": 1562,
+   "time": "J2 02:02",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1576,
+   "time": "J2 02:16",
+   "type": "claim",
+   "text": "A prend la mission #83 (0.21 $, 2 tours) — marge espérée +0.095 $ (2 tours)"
+  },
+  {
+   "minute": 1577,
+   "time": "J2 02:17",
+   "type": "paid",
+   "text": "A est payé 0.21 $ pour la mission #83 (USDC 20.48 $)"
+  },
+  {
+   "minute": 1578,
+   "time": "J2 02:18",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1628,
+   "time": "J2 03:08",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1638,
+   "time": "J2 03:18",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1640,
+   "time": "J2 03:20",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1644,
+   "time": "J2 03:24",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1662,
+   "time": "J2 03:42",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1713,
+   "time": "J2 04:33",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1722,
+   "time": "J2 04:42",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1726,
+   "time": "J2 04:46",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1728,
+   "time": "J2 04:48",
+   "type": "claim",
+   "text": "A prend la mission #91 (0.36 $, 3 tours) — marge espérée +0.127 $ (3 tours)"
+  },
+  {
+   "minute": 1730,
+   "time": "J2 04:50",
+   "type": "paid",
+   "text": "A est payé 0.36 $ pour la mission #91 (USDC 20.84 $)"
+  },
+  {
+   "minute": 1731,
+   "time": "J2 04:51",
+   "type": "claim",
+   "text": "A prend la mission #92 (0.21 $, 2 tours) — marge espérée +0.077 $ (2 tours)"
+  },
+  {
+   "minute": 1732,
+   "time": "J2 04:52",
+   "type": "paid",
+   "text": "A est payé 0.21 $ pour la mission #92 (USDC 21.05 $)"
+  },
+  {
+   "minute": 1733,
+   "time": "J2 04:53",
+   "type": "tier",
+   "text": "A passe au niveau « low_compute » (crédits 0.48 $) → modèle Haiku 4.5"
+  },
+  {
+   "minute": 1733,
+   "time": "J2 04:53",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1760,
+   "time": "J2 05:20",
+   "type": "claim",
+   "text": "A prend la mission #93 (0.38 $, 3 tours) — marge espérée +0.109 $ (3 tours)"
+  },
+  {
+   "minute": 1762,
+   "time": "J2 05:22",
+   "type": "paid",
+   "text": "A est payé 0.38 $ pour la mission #93 (USDC 21.43 $)"
+  },
+  {
+   "minute": 1763,
+   "time": "J2 05:23",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1796,
+   "time": "J2 05:56",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1808,
+   "time": "J2 06:08",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1818,
+   "time": "J2 06:18",
+   "type": "claim",
+   "text": "A prend la mission #96 (0.19 $, 2 tours) — marge espérée +0.082 $ (2 tours)"
+  },
+  {
+   "minute": 1819,
+   "time": "J2 06:19",
+   "type": "fail",
+   "text": "A rate la mission #96 : le client refuse, 2 tours payés pour rien"
+  },
+  {
+   "minute": 1820,
+   "time": "J2 06:20",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1828,
+   "time": "J2 06:28",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1850,
+   "time": "J2 06:50",
+   "type": "claim",
+   "text": "A prend la mission #98 (0.34 $, 3 tours) — marge espérée +0.091 $ (3 tours)"
+  },
+  {
+   "minute": 1852,
+   "time": "J2 06:52",
+   "type": "paid",
+   "text": "A est payé 0.34 $ pour la mission #98 (USDC 21.77 $)"
+  },
+  {
+   "minute": 1853,
+   "time": "J2 06:53",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1860,
+   "time": "J2 07:00",
+   "type": "claim",
+   "text": "A prend la mission #99 (0.32 $, 3 tours) — marge espérée +0.082 $ (3 tours)"
+  },
+  {
+   "minute": 1862,
+   "time": "J2 07:02",
+   "type": "tier",
+   "text": "A passe au niveau « critical » (crédits 0.08 $) → modèle Haiku 4.5"
+  },
+  {
+   "minute": 1862,
+   "time": "J2 07:02",
+   "type": "topup",
+   "text": "A convertit 5 $ d'USDC en crédits (reste 16.77 $ d'USDC)"
+  },
+  {
+   "minute": 1862,
+   "time": "J2 07:02",
+   "type": "fail",
+   "text": "A rate la mission #99 : le client refuse, 3 tours payés pour rien"
+  },
+  {
+   "minute": 1863,
+   "time": "J2 07:03",
+   "type": "tier",
+   "text": "A passe au niveau « high » (crédits 5.06 $) → modèle Sonnet 5.5"
+  },
+  {
+   "minute": 1863,
+   "time": "J2 07:03",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1870,
+   "time": "J2 07:10",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1871,
+   "time": "J2 07:11",
+   "type": "tier",
+   "text": "A passe au niveau « normal » (crédits 4.96 $) → modèle Sonnet 5.5"
+  },
+  {
+   "minute": 1886,
+   "time": "J2 07:26",
+   "type": "claim",
+   "text": "A prend la mission #101 (0.19 $, 2 tours) — marge espérée +0.078 $ (2 tours)"
+  },
+  {
+   "minute": 1887,
+   "time": "J2 07:27",
+   "type": "paid",
+   "text": "A est payé 0.19 $ pour la mission #101 (USDC 16.96 $)"
+  },
+  {
+   "minute": 1888,
+   "time": "J2 07:28",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1920,
+   "time": "J2 08:00",
+   "type": "claim",
+   "text": "A prend la mission #102 (0.39 $, 3 tours) — marge espérée +0.148 $ (3 tours)"
+  },
+  {
+   "minute": 1922,
+   "time": "J2 08:02",
+   "type": "fail",
+   "text": "A rate la mission #102 : le client refuse, 3 tours payés pour rien"
+  },
+  {
+   "minute": 1923,
+   "time": "J2 08:03",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1924,
+   "time": "J2 08:04",
+   "type": "claim",
+   "text": "A prend la mission #103 (0.28 $, 3 tours) — marge espérée +0.071 $ (3 tours)"
+  },
+  {
+   "minute": 1926,
+   "time": "J2 08:06",
+   "type": "paid",
+   "text": "A est payé 0.28 $ pour la mission #103 (USDC 17.24 $)"
+  },
+  {
+   "minute": 1927,
+   "time": "J2 08:07",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1956,
+   "time": "J2 08:36",
+   "type": "claim",
+   "text": "A prend la mission #104 (0.20 $, 2 tours) — marge espérée +0.087 $ (2 tours)"
+  },
+  {
+   "minute": 1957,
+   "time": "J2 08:37",
+   "type": "paid",
+   "text": "A est payé 0.20 $ pour la mission #104 (USDC 17.44 $)"
+  },
+  {
+   "minute": 1958,
+   "time": "J2 08:38",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 1984,
+   "time": "J2 09:04",
+   "type": "claim",
+   "text": "A prend la mission #105 (0.28 $, 3 tours) — marge espérée +0.071 $ (3 tours)"
+  },
+  {
+   "minute": 1986,
+   "time": "J2 09:06",
+   "type": "fail",
+   "text": "A rate la mission #105 : le client refuse, 3 tours payés pour rien"
+  },
+  {
+   "minute": 1987,
+   "time": "J2 09:07",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 2006,
+   "time": "J2 09:26",
+   "type": "claim",
+   "text": "A prend la mission #106 (0.38 $, 3 tours) — marge espérée +0.141 $ (3 tours)"
+  },
+  {
+   "minute": 2008,
+   "time": "J2 09:28",
+   "type": "fail",
+   "text": "A rate la mission #106 : le client refuse, 3 tours payés pour rien"
+  },
+  {
+   "minute": 2009,
+   "time": "J2 09:29",
+   "type": "claim",
+   "text": "A prend la mission #107 (0.37 $, 3 tours) — marge espérée +0.106 $ (3 tours)"
+  },
+  {
+   "minute": 2011,
+   "time": "J2 09:31",
+   "type": "paid",
+   "text": "A est payé 0.37 $ pour la mission #107 (USDC 17.81 $)"
+  },
+  {
+   "minute": 2012,
+   "time": "J2 09:32",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 2022,
+   "time": "J2 09:42",
+   "type": "claim",
+   "text": "A prend la mission #108 (0.18 $, 2 tours) — marge espérée +0.070 $ (2 tours)"
+  },
+  {
+   "minute": 2023,
+   "time": "J2 09:43",
+   "type": "paid",
+   "text": "A est payé 0.18 $ pour la mission #108 (USDC 17.99 $)"
+  },
+  {
+   "minute": 2024,
+   "time": "J2 09:44",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 2038,
+   "time": "J2 09:58",
+   "type": "claim",
+   "text": "A prend la mission #109 (0.37 $, 3 tours) — marge espérée +0.134 $ (3 tours)"
+  },
+  {
+   "minute": 2040,
+   "time": "J2 10:00",
+   "type": "fail",
+   "text": "A rate la mission #109 : le client refuse, 3 tours payés pour rien"
+  },
+  {
+   "minute": 2041,
+   "time": "J2 10:01",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 2054,
+   "time": "J2 10:14",
+   "type": "claim",
+   "text": "A prend la mission #110 (0.29 $, 3 tours) — marge espérée +0.078 $ (3 tours)"
+  },
+  {
+   "minute": 2056,
+   "time": "J2 10:16",
+   "type": "paid",
+   "text": "A est payé 0.29 $ pour la mission #110 (USDC 18.28 $)"
+  },
+  {
+   "minute": 2057,
+   "time": "J2 10:17",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2076,
+   "time": "J2 10:36",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2112,
+   "time": "J2 11:12",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2126,
+   "time": "J2 11:26",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2128,
+   "time": "J2 11:28",
+   "type": "claim",
+   "text": "A prend la mission #115 (0.39 $, 3 tours) — marge espérée +0.148 $ (3 tours)"
+  },
+  {
+   "minute": 2130,
+   "time": "J2 11:30",
+   "type": "paid",
+   "text": "A est payé 0.39 $ pour la mission #115 (USDC 18.67 $)"
+  },
+  {
+   "minute": 2131,
+   "time": "J2 11:31",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2150,
+   "time": "J2 11:50",
+   "type": "claim",
+   "text": "A prend la mission #116 (0.33 $, 3 tours) — marge espérée +0.106 $ (3 tours)"
+  },
+  {
+   "minute": 2152,
+   "time": "J2 11:52",
+   "type": "paid",
+   "text": "A est payé 0.33 $ pour la mission #116 (USDC 19.00 $)"
+  },
+  {
+   "minute": 2153,
+   "time": "J2 11:53",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2204,
+   "time": "J2 12:44",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2255,
+   "time": "J2 13:35",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 2274,
+   "time": "J2 13:54",
+   "type": "claim",
+   "text": "A prend la mission #117 (0.20 $, 2 tours) — marge espérée +0.087 $ (2 tours)"
+  },
+  {
+   "minute": 2275,
+   "time": "J2 13:55",
+   "type": "paid",
+   "text": "A est payé 0.20 $ pour la mission #117 (USDC 19.20 $)"
+  },
+  {
+   "minute": 2276,
+   "time": "J2 13:56",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 2278,
+   "time": "J2 13:58",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2284,
+   "time": "J2 14:04",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2308,
+   "time": "J2 14:28",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2326,
+   "time": "J2 14:46",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2366,
+   "time": "J2 15:26",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2370,
+   "time": "J2 15:30",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2376,
+   "time": "J2 15:36",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2378,
+   "time": "J2 15:38",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2396,
+   "time": "J2 15:56",
+   "type": "claim",
+   "text": "A prend la mission #126 (0.22 $, 2 tours) — marge espérée +0.104 $ (2 tours)"
+  },
+  {
+   "minute": 2397,
+   "time": "J2 15:57",
+   "type": "paid",
+   "text": "A est payé 0.22 $ pour la mission #126 (USDC 19.42 $)"
+  },
+  {
+   "minute": 2398,
+   "time": "J2 15:58",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2400,
+   "time": "J2 16:00",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2416,
+   "time": "J2 16:16",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2424,
+   "time": "J2 16:24",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2426,
+   "time": "J2 16:26",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2432,
+   "time": "J2 16:32",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2436,
+   "time": "J2 16:36",
+   "type": "claim",
+   "text": "A prend la mission #132 (0.28 $, 3 tours) — marge espérée +0.071 $ (3 tours)"
+  },
+  {
+   "minute": 2438,
+   "time": "J2 16:38",
+   "type": "paid",
+   "text": "A est payé 0.28 $ pour la mission #132 (USDC 19.70 $)"
+  },
+  {
+   "minute": 2439,
+   "time": "J2 16:39",
+   "type": "claim",
+   "text": "A prend la mission #133 (0.35 $, 3 tours) — marge espérée +0.092 $ (3 tours)"
+  },
+  {
+   "minute": 2441,
+   "time": "J2 16:41",
+   "type": "paid",
+   "text": "A est payé 0.35 $ pour la mission #133 (USDC 20.05 $)"
+  },
+  {
+   "minute": 2442,
+   "time": "J2 16:42",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2474,
+   "time": "J2 17:14",
+   "type": "claim",
+   "text": "A prend la mission #134 (0.29 $, 3 tours) — marge espérée +0.078 $ (3 tours)"
+  },
+  {
+   "minute": 2476,
+   "time": "J2 17:16",
+   "type": "paid",
+   "text": "A est payé 0.29 $ pour la mission #134 (USDC 20.34 $)"
+  },
+  {
+   "minute": 2477,
+   "time": "J2 17:17",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2490,
+   "time": "J2 17:30",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2526,
+   "time": "J2 18:06",
+   "type": "claim",
+   "text": "A prend la mission #136 (0.35 $, 3 tours) — marge espérée +0.120 $ (3 tours)"
+  },
+  {
+   "minute": 2528,
+   "time": "J2 18:08",
+   "type": "fail",
+   "text": "A rate la mission #136 : le client refuse, 3 tours payés pour rien"
+  },
+  {
+   "minute": 2529,
+   "time": "J2 18:09",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2546,
+   "time": "J2 18:26",
+   "type": "claim",
+   "text": "A prend la mission #137 (0.22 $, 2 tours) — marge espérée +0.104 $ (2 tours)"
+  },
+  {
+   "minute": 2547,
+   "time": "J2 18:27",
+   "type": "paid",
+   "text": "A est payé 0.22 $ pour la mission #137 (USDC 20.56 $)"
+  },
+  {
+   "minute": 2548,
+   "time": "J2 18:28",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2556,
+   "time": "J2 18:36",
+   "type": "claim",
+   "text": "A prend la mission #138 (0.22 $, 2 tours) — marge espérée +0.104 $ (2 tours)"
+  },
+  {
+   "minute": 2557,
+   "time": "J2 18:37",
+   "type": "paid",
+   "text": "A est payé 0.22 $ pour la mission #138 (USDC 20.78 $)"
+  },
+  {
+   "minute": 2558,
+   "time": "J2 18:38",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2568,
+   "time": "J2 18:48",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2600,
+   "time": "J2 19:20",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2602,
+   "time": "J2 19:22",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2604,
+   "time": "J2 19:24",
+   "type": "claim",
+   "text": "A prend la mission #142 (0.32 $, 3 tours) — marge espérée +0.099 $ (3 tours)"
+  },
+  {
+   "minute": 2606,
+   "time": "J2 19:26",
+   "type": "paid",
+   "text": "A est payé 0.32 $ pour la mission #142 (USDC 21.10 $)"
+  },
+  {
+   "minute": 2607,
+   "time": "J2 19:27",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2608,
+   "time": "J2 19:28",
+   "type": "tier",
+   "text": "A passe au niveau « low_compute » (crédits 0.46 $) → modèle Haiku 4.5"
+  },
+  {
+   "minute": 2658,
+   "time": "J2 20:18",
+   "type": "claim",
+   "text": "A prend la mission #140 (0.17 $, 2 tours) — marge espérée +0.069 $ (2 tours)"
+  },
+  {
+   "minute": 2659,
+   "time": "J2 20:19",
+   "type": "paid",
+   "text": "A est payé 0.17 $ pour la mission #140 (USDC 21.27 $)"
+  },
+  {
+   "minute": 2660,
+   "time": "J2 20:20",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2682,
+   "time": "J2 20:42",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2718,
+   "time": "J2 21:18",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2722,
+   "time": "J2 21:22",
+   "type": "claim",
+   "text": "A prend la mission #145 (0.17 $, 2 tours) — marge espérée +0.069 $ (2 tours)"
+  },
+  {
+   "minute": 2723,
+   "time": "J2 21:23",
+   "type": "fail",
+   "text": "A rate la mission #145 : le client refuse, 2 tours payés pour rien"
+  },
+  {
+   "minute": 2724,
+   "time": "J2 21:24",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2750,
+   "time": "J2 21:50",
+   "type": "claim",
+   "text": "A prend la mission #147 (0.22 $, 2 tours) — marge espérée +0.101 $ (2 tours)"
+  },
+  {
+   "minute": 2751,
+   "time": "J2 21:51",
+   "type": "fail",
+   "text": "A rate la mission #147 : le client refuse, 2 tours payés pour rien"
+  },
+  {
+   "minute": 2752,
+   "time": "J2 21:52",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2774,
+   "time": "J2 22:14",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2780,
+   "time": "J2 22:20",
+   "type": "claim",
+   "text": "A prend la mission #149 (0.21 $, 2 tours) — marge espérée +0.095 $ (2 tours)"
+  },
+  {
+   "minute": 2781,
+   "time": "J2 22:21",
+   "type": "paid",
+   "text": "A est payé 0.21 $ pour la mission #149 (USDC 21.48 $)"
+  },
+  {
+   "minute": 2782,
+   "time": "J2 22:22",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2808,
+   "time": "J2 22:48",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2809,
+   "time": "J2 22:49",
+   "type": "tier",
+   "text": "A passe au niveau « critical » (crédits 0.08 $) → modèle Haiku 4.5"
+  },
+  {
+   "minute": 2809,
+   "time": "J2 22:49",
+   "type": "topup",
+   "text": "A convertit 5 $ d'USDC en crédits (reste 16.48 $ d'USDC)"
+  },
+  {
+   "minute": 2810,
+   "time": "J2 22:50",
+   "type": "tier",
+   "text": "A passe au niveau « high » (crédits 5.08 $) → modèle Sonnet 5.5"
+  },
+  {
+   "minute": 2859,
+   "time": "J2 23:39",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2860,
+   "time": "J2 23:40",
+   "type": "claim",
+   "text": "A prend la mission #151 (0.33 $, 3 tours) — marge espérée +0.106 $ (3 tours)"
+  },
+  {
+   "minute": 2861,
+   "time": "J2 23:41",
+   "type": "tier",
+   "text": "A passe au niveau « normal » (crédits 4.99 $) → modèle Sonnet 5.5"
+  },
+  {
+   "minute": 2862,
+   "time": "J2 23:42",
+   "type": "paid",
+   "text": "A est payé 0.33 $ pour la mission #151 (USDC 16.81 $)"
+  },
+  {
+   "minute": 2863,
+   "time": "J2 23:43",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2864,
+   "time": "J2 23:44",
+   "type": "claim",
+   "text": "A prend la mission #152 (0.37 $, 3 tours) — marge espérée +0.134 $ (3 tours)"
+  },
+  {
+   "minute": 2866,
+   "time": "J2 23:46",
+   "type": "fail",
+   "text": "A rate la mission #152 : le client refuse, 3 tours payés pour rien"
+  },
+  {
+   "minute": 2867,
+   "time": "J2 23:47",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2878,
+   "time": "J2 23:58",
+   "type": "claim",
+   "text": "A prend la mission #153 (0.18 $, 2 tours) — marge espérée +0.070 $ (2 tours)"
+  },
+  {
+   "minute": 2879,
+   "time": "J2 23:59",
+   "type": "paid",
+   "text": "A est payé 0.18 $ pour la mission #153 (USDC 16.99 $)"
+  },
+  {
+   "minute": 2880,
+   "time": "J3 00:00",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2882,
+   "time": "J3 00:02",
+   "type": "claim",
+   "text": "A prend la mission #155 (0.21 $, 2 tours) — marge espérée +0.095 $ (2 tours)"
+  },
+  {
+   "minute": 2883,
+   "time": "J3 00:03",
+   "type": "paid",
+   "text": "A est payé 0.21 $ pour la mission #155 (USDC 17.20 $)"
+  },
+  {
+   "minute": 2884,
+   "time": "J3 00:04",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2924,
+   "time": "J3 00:44",
+   "type": "claim",
+   "text": "A prend la mission #156 (0.28 $, 3 tours) — marge espérée +0.071 $ (3 tours)"
+  },
+  {
+   "minute": 2926,
+   "time": "J3 00:46",
+   "type": "paid",
+   "text": "A est payé 0.28 $ pour la mission #156 (USDC 17.48 $)"
+  },
+  {
+   "minute": 2927,
+   "time": "J3 00:47",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 2978,
+   "time": "J3 01:38",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3006,
+   "time": "J3 02:06",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3008,
+   "time": "J3 02:08",
+   "type": "claim",
+   "text": "A prend la mission #158 (0.29 $, 3 tours) — marge espérée +0.078 $ (3 tours)"
+  },
+  {
+   "minute": 3010,
+   "time": "J3 02:10",
+   "type": "paid",
+   "text": "A est payé 0.29 $ pour la mission #158 (USDC 17.77 $)"
+  },
+  {
+   "minute": 3011,
+   "time": "J3 02:11",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3022,
+   "time": "J3 02:22",
+   "type": "claim",
+   "text": "A prend la mission #159 (0.18 $, 2 tours) — marge espérée +0.070 $ (2 tours)"
+  },
+  {
+   "minute": 3023,
+   "time": "J3 02:23",
+   "type": "fail",
+   "text": "A rate la mission #159 : le client refuse, 2 tours payés pour rien"
+  },
+  {
+   "minute": 3024,
+   "time": "J3 02:24",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3042,
+   "time": "J3 02:42",
+   "type": "claim",
+   "text": "A prend la mission #160 (0.19 $, 2 tours) — marge espérée +0.078 $ (2 tours)"
+  },
+  {
+   "minute": 3043,
+   "time": "J3 02:43",
+   "type": "paid",
+   "text": "A est payé 0.19 $ pour la mission #160 (USDC 17.96 $)"
+  },
+  {
+   "minute": 3044,
+   "time": "J3 02:44",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3054,
+   "time": "J3 02:54",
+   "type": "claim",
+   "text": "A prend la mission #161 (0.18 $, 2 tours) — marge espérée +0.070 $ (2 tours)"
+  },
+  {
+   "minute": 3055,
+   "time": "J3 02:55",
+   "type": "paid",
+   "text": "A est payé 0.18 $ pour la mission #161 (USDC 18.14 $)"
+  },
+  {
+   "minute": 3056,
+   "time": "J3 02:56",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3074,
+   "time": "J3 03:14",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3078,
+   "time": "J3 03:18",
+   "type": "claim",
+   "text": "A prend la mission #163 (0.38 $, 3 tours) — marge espérée +0.141 $ (3 tours)"
+  },
+  {
+   "minute": 3080,
+   "time": "J3 03:20",
+   "type": "fail",
+   "text": "A rate la mission #163 : le client refuse, 3 tours payés pour rien"
+  },
+  {
+   "minute": 3081,
+   "time": "J3 03:21",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3100,
+   "time": "J3 03:40",
+   "type": "claim",
+   "text": "A prend la mission #164 (0.31 $, 3 tours) — marge espérée +0.092 $ (3 tours)"
+  },
+  {
+   "minute": 3102,
+   "time": "J3 03:42",
+   "type": "fail",
+   "text": "A rate la mission #164 : le client refuse, 3 tours payés pour rien"
+  },
+  {
+   "minute": 3103,
+   "time": "J3 03:43",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3136,
+   "time": "J3 04:16",
+   "type": "claim",
+   "text": "A prend la mission #165 (0.19 $, 2 tours) — marge espérée +0.078 $ (2 tours)"
+  },
+  {
+   "minute": 3137,
+   "time": "J3 04:17",
+   "type": "fail",
+   "text": "A rate la mission #165 : le client refuse, 2 tours payés pour rien"
+  },
+  {
+   "minute": 3138,
+   "time": "J3 04:18",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 3156,
+   "time": "J3 04:36",
+   "type": "claim",
+   "text": "A prend la mission #166 (0.33 $, 3 tours) — marge espérée +0.106 $ (3 tours)"
+  },
+  {
+   "minute": 3158,
+   "time": "J3 04:38",
+   "type": "paid",
+   "text": "A est payé 0.33 $ pour la mission #166 (USDC 18.47 $)"
+  },
+  {
+   "minute": 3159,
+   "time": "J3 04:39",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 3166,
+   "time": "J3 04:46",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3174,
+   "time": "J3 04:54",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3190,
+   "time": "J3 05:10",
+   "type": "claim",
+   "text": "A prend la mission #170 (0.20 $, 2 tours) — marge espérée +0.087 $ (2 tours)"
+  },
+  {
+   "minute": 3191,
+   "time": "J3 05:11",
+   "type": "paid",
+   "text": "A est payé 0.20 $ pour la mission #170 (USDC 18.67 $)"
+  },
+  {
+   "minute": 3192,
+   "time": "J3 05:12",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3198,
+   "time": "J3 05:18",
+   "type": "claim",
+   "text": "A prend la mission #171 (0.28 $, 3 tours) — marge espérée +0.071 $ (3 tours)"
+  },
+  {
+   "minute": 3200,
+   "time": "J3 05:20",
+   "type": "paid",
+   "text": "A est payé 0.28 $ pour la mission #171 (USDC 18.95 $)"
+  },
+  {
+   "minute": 3201,
+   "time": "J3 05:21",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3216,
+   "time": "J3 05:36",
+   "type": "claim",
+   "text": "A prend la mission #172 (0.30 $, 3 tours) — marge espérée +0.085 $ (3 tours)"
+  },
+  {
+   "minute": 3218,
+   "time": "J3 05:38",
+   "type": "fail",
+   "text": "A rate la mission #172 : le client refuse, 3 tours payés pour rien"
+  },
+  {
+   "minute": 3219,
+   "time": "J3 05:39",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3230,
+   "time": "J3 05:50",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3232,
+   "time": "J3 05:52",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3266,
+   "time": "J3 06:26",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3298,
+   "time": "J3 06:58",
+   "type": "claim",
+   "text": "A prend la mission #176 (0.34 $, 3 tours) — marge espérée +0.113 $ (3 tours)"
+  },
+  {
+   "minute": 3300,
+   "time": "J3 07:00",
+   "type": "paid",
+   "text": "A est payé 0.34 $ pour la mission #176 (USDC 19.29 $)"
+  },
+  {
+   "minute": 3301,
+   "time": "J3 07:01",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3348,
+   "time": "J3 07:48",
+   "type": "claim",
+   "text": "A prend la mission #177 (0.19 $, 2 tours) — marge espérée +0.078 $ (2 tours)"
+  },
+  {
+   "minute": 3349,
+   "time": "J3 07:49",
+   "type": "paid",
+   "text": "A est payé 0.19 $ pour la mission #177 (USDC 19.48 $)"
+  },
+  {
+   "minute": 3350,
+   "time": "J3 07:50",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3352,
+   "time": "J3 07:52",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3403,
+   "time": "J3 08:43",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3422,
+   "time": "J3 09:02",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3473,
+   "time": "J3 09:53",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3480,
+   "time": "J3 10:00",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3484,
+   "time": "J3 10:04",
+   "type": "claim",
+   "text": "A prend la mission #181 (0.36 $, 3 tours) — marge espérée +0.127 $ (3 tours)"
+  },
+  {
+   "minute": 3486,
+   "time": "J3 10:06",
+   "type": "paid",
+   "text": "A est payé 0.36 $ pour la mission #181 (USDC 19.84 $)"
+  },
+  {
+   "minute": 3487,
+   "time": "J3 10:07",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3498,
+   "time": "J3 10:18",
+   "type": "claim",
+   "text": "A prend la mission #182 (0.31 $, 3 tours) — marge espérée +0.092 $ (3 tours)"
+  },
+  {
+   "minute": 3500,
+   "time": "J3 10:20",
+   "type": "paid",
+   "text": "A est payé 0.31 $ pour la mission #182 (USDC 20.15 $)"
+  },
+  {
+   "minute": 3501,
+   "time": "J3 10:21",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3524,
+   "time": "J3 10:44",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3546,
+   "time": "J3 11:06",
+   "type": "claim",
+   "text": "A prend la mission #184 (0.36 $, 3 tours) — marge espérée +0.127 $ (3 tours)"
+  },
+  {
+   "minute": 3548,
+   "time": "J3 11:08",
+   "type": "paid",
+   "text": "A est payé 0.36 $ pour la mission #184 (USDC 20.51 $)"
+  },
+  {
+   "minute": 3549,
+   "time": "J3 11:09",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3554,
+   "time": "J3 11:14",
+   "type": "claim",
+   "text": "A prend la mission #185 (0.19 $, 2 tours) — marge espérée +0.078 $ (2 tours)"
+  },
+  {
+   "minute": 3555,
+   "time": "J3 11:15",
+   "type": "paid",
+   "text": "A est payé 0.19 $ pour la mission #185 (USDC 20.70 $)"
+  },
+  {
+   "minute": 3556,
+   "time": "J3 11:16",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3558,
+   "time": "J3 11:18",
+   "type": "claim",
+   "text": "A prend la mission #186 (0.20 $, 2 tours) — marge espérée +0.087 $ (2 tours)"
+  },
+  {
+   "minute": 3559,
+   "time": "J3 11:19",
+   "type": "paid",
+   "text": "A est payé 0.20 $ pour la mission #186 (USDC 20.90 $)"
+  },
+  {
+   "minute": 3560,
+   "time": "J3 11:20",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3566,
+   "time": "J3 11:26",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3600,
+   "time": "J3 12:00",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3602,
+   "time": "J3 12:02",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3603,
+   "time": "J3 12:03",
+   "type": "tier",
+   "text": "A passe au niveau « low_compute » (crédits 0.50 $) → modèle Haiku 4.5"
+  },
+  {
+   "minute": 3614,
+   "time": "J3 12:14",
+   "type": "claim",
+   "text": "A prend la mission #191 (0.35 $, 3 tours) — marge espérée +0.095 $ (3 tours)"
+  },
+  {
+   "minute": 3616,
+   "time": "J3 12:16",
+   "type": "paid",
+   "text": "A est payé 0.35 $ pour la mission #191 (USDC 21.25 $)"
+  },
+  {
+   "minute": 3617,
+   "time": "J3 12:17",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3632,
+   "time": "J3 12:32",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3668,
+   "time": "J3 13:08",
+   "type": "claim",
+   "text": "A prend la mission #193 (0.21 $, 2 tours) — marge espérée +0.095 $ (2 tours)"
+  },
+  {
+   "minute": 3669,
+   "time": "J3 13:09",
+   "type": "fail",
+   "text": "A rate la mission #193 : le client refuse, 2 tours payés pour rien"
+  },
+  {
+   "minute": 3670,
+   "time": "J3 13:10",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3700,
+   "time": "J3 13:40",
+   "type": "claim",
+   "text": "A prend la mission #194 (0.19 $, 2 tours) — marge espérée +0.082 $ (2 tours)"
+  },
+  {
+   "minute": 3701,
+   "time": "J3 13:41",
+   "type": "paid",
+   "text": "A est payé 0.19 $ pour la mission #194 (USDC 21.44 $)"
+  },
+  {
+   "minute": 3702,
+   "time": "J3 13:42",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3724,
+   "time": "J3 14:04",
+   "type": "claim",
+   "text": "A prend la mission #195 (0.20 $, 2 tours) — marge espérée +0.088 $ (2 tours)"
+  },
+  {
+   "minute": 3725,
+   "time": "J3 14:05",
+   "type": "paid",
+   "text": "A est payé 0.20 $ pour la mission #195 (USDC 21.64 $)"
+  },
+  {
+   "minute": 3726,
+   "time": "J3 14:06",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3744,
+   "time": "J3 14:24",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3746,
+   "time": "J3 14:26",
+   "type": "claim",
+   "text": "A prend la mission #197 (0.34 $, 3 tours) — marge espérée +0.091 $ (3 tours)"
+  },
+  {
+   "minute": 3748,
+   "time": "J3 14:28",
+   "type": "tier",
+   "text": "A passe au niveau « critical » (crédits 0.10 $) → modèle Haiku 4.5"
+  },
+  {
+   "minute": 3748,
+   "time": "J3 14:28",
+   "type": "topup",
+   "text": "A convertit 5 $ d'USDC en crédits (reste 16.64 $ d'USDC)"
+  },
+  {
+   "minute": 3748,
+   "time": "J3 14:28",
+   "type": "fail",
+   "text": "A rate la mission #197 : le client refuse, 3 tours payés pour rien"
+  },
+  {
+   "minute": 3749,
+   "time": "J3 14:29",
+   "type": "tier",
+   "text": "A passe au niveau « high » (crédits 5.08 $) → modèle Sonnet 5.5"
+  },
+  {
+   "minute": 3749,
+   "time": "J3 14:29",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3764,
+   "time": "J3 14:44",
+   "type": "claim",
+   "text": "A prend la mission #198 (0.19 $, 2 tours) — marge espérée +0.078 $ (2 tours)"
+  },
+  {
+   "minute": 3765,
+   "time": "J3 14:45",
+   "type": "tier",
+   "text": "A passe au niveau « normal » (crédits 4.98 $) → modèle Sonnet 5.5"
+  },
+  {
+   "minute": 3765,
+   "time": "J3 14:45",
+   "type": "paid",
+   "text": "A est payé 0.19 $ pour la mission #198 (USDC 16.83 $)"
+  },
+  {
+   "minute": 3766,
+   "time": "J3 14:46",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3782,
+   "time": "J3 15:02",
+   "type": "claim",
+   "text": "A prend la mission #196 (0.28 $, 3 tours) — marge espérée +0.071 $ (3 tours)"
+  },
+  {
+   "minute": 3784,
+   "time": "J3 15:04",
+   "type": "paid",
+   "text": "A est payé 0.28 $ pour la mission #196 (USDC 17.11 $)"
+  },
+  {
+   "minute": 3785,
+   "time": "J3 15:05",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3824,
+   "time": "J3 15:44",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3854,
+   "time": "J3 16:14",
+   "type": "claim",
+   "text": "A prend la mission #201 (0.35 $, 3 tours) — marge espérée +0.120 $ (3 tours)"
+  },
+  {
+   "minute": 3856,
+   "time": "J3 16:16",
+   "type": "paid",
+   "text": "A est payé 0.35 $ pour la mission #201 (USDC 17.46 $)"
+  },
+  {
+   "minute": 3857,
+   "time": "J3 16:17",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3860,
+   "time": "J3 16:20",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3911,
+   "time": "J3 17:11",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 3962,
+   "time": "J3 18:02",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 3998,
+   "time": "J3 18:38",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 4024,
+   "time": "J3 19:04",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 4075,
+   "time": "J3 19:55",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 4096,
+   "time": "J3 20:16",
+   "type": "claim",
+   "text": "A prend la mission #205 (0.37 $, 3 tours) — marge espérée +0.134 $ (3 tours)"
+  },
+  {
+   "minute": 4098,
+   "time": "J3 20:18",
+   "type": "paid",
+   "text": "A est payé 0.37 $ pour la mission #205 (USDC 17.83 $)"
+  },
+  {
+   "minute": 4099,
+   "time": "J3 20:19",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 4132,
+   "time": "J3 20:52",
+   "type": "claim",
+   "text": "A prend la mission #208 (0.39 $, 3 tours) — marge espérée +0.148 $ (3 tours)"
+  },
+  {
+   "minute": 4134,
+   "time": "J3 20:54",
+   "type": "fail",
+   "text": "A rate la mission #208 : le client refuse, 3 tours payés pour rien"
+  },
+  {
+   "minute": 4135,
+   "time": "J3 20:55",
+   "type": "claim",
+   "text": "A prend la mission #207 (0.36 $, 3 tours) — marge espérée +0.099 $ (3 tours)"
+  },
+  {
+   "minute": 4137,
+   "time": "J3 20:57",
+   "type": "paid",
+   "text": "A est payé 0.36 $ pour la mission #207 (USDC 18.19 $)"
+  },
+  {
+   "minute": 4138,
+   "time": "J3 20:58",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 4180,
+   "time": "J3 21:40",
+   "type": "claim",
+   "text": "A prend la mission #206 (0.31 $, 3 tours) — marge espérée +0.092 $ (3 tours)"
+  },
+  {
+   "minute": 4182,
+   "time": "J3 21:42",
+   "type": "fail",
+   "text": "A rate la mission #206 : le client refuse, 3 tours payés pour rien"
+  },
+  {
+   "minute": 4183,
+   "time": "J3 21:43",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 4200,
+   "time": "J3 22:00",
+   "type": "claim",
+   "text": "A prend la mission #210 (0.28 $, 3 tours) — marge espérée +0.071 $ (3 tours)"
+  },
+  {
+   "minute": 4202,
+   "time": "J3 22:02",
+   "type": "paid",
+   "text": "A est payé 0.28 $ pour la mission #210 (USDC 18.47 $)"
+  },
+  {
+   "minute": 4203,
+   "time": "J3 22:03",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 4212,
+   "time": "J3 22:12",
+   "type": "claim",
+   "text": "A prend la mission #212 (0.21 $, 2 tours) — marge espérée +0.095 $ (2 tours)"
+  },
+  {
+   "minute": 4213,
+   "time": "J3 22:13",
+   "type": "paid",
+   "text": "A est payé 0.21 $ pour la mission #212 (USDC 18.68 $)"
+  },
+  {
+   "minute": 4214,
+   "time": "J3 22:14",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 4230,
+   "time": "J3 22:30",
+   "type": "claim",
+   "text": "A prend la mission #213 (0.21 $, 2 tours) — marge espérée +0.095 $ (2 tours)"
+  },
+  {
+   "minute": 4231,
+   "time": "J3 22:31",
+   "type": "paid",
+   "text": "A est payé 0.21 $ pour la mission #213 (USDC 18.89 $)"
+  },
+  {
+   "minute": 4232,
+   "time": "J3 22:32",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 4236,
+   "time": "J3 22:36",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 4240,
+   "time": "J3 22:40",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 4250,
+   "time": "J3 22:50",
+   "type": "claim",
+   "text": "A prend la mission #216 (0.38 $, 3 tours) — marge espérée +0.141 $ (3 tours)"
+  },
+  {
+   "minute": 4252,
+   "time": "J3 22:52",
+   "type": "paid",
+   "text": "A est payé 0.38 $ pour la mission #216 (USDC 19.27 $)"
+  },
+  {
+   "minute": 4253,
+   "time": "J3 22:53",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 4256,
+   "time": "J3 22:56",
+   "type": "claim",
+   "text": "A prend la mission #218 (0.19 $, 2 tours) — marge espérée +0.078 $ (2 tours)"
+  },
+  {
+   "minute": 4257,
+   "time": "J3 22:57",
+   "type": "paid",
+   "text": "A est payé 0.19 $ pour la mission #218 (USDC 19.46 $)"
+  },
+  {
+   "minute": 4258,
+   "time": "J3 22:58",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 4262,
+   "time": "J3 23:02",
+   "type": "claim",
+   "text": "A prend la mission #217 (0.18 $, 2 tours) — marge espérée +0.070 $ (2 tours)"
+  },
+  {
+   "minute": 4263,
+   "time": "J3 23:03",
+   "type": "paid",
+   "text": "A est payé 0.18 $ pour la mission #217 (USDC 19.64 $)"
+  },
+  {
+   "minute": 4264,
+   "time": "J3 23:04",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 4280,
+   "time": "J3 23:20",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  },
+  {
+   "minute": 4284,
+   "time": "J3 23:24",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission rentable)"
+  }
+ ]
+}

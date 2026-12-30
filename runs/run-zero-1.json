@@ -1,0 +1,573 @@
+{
+ "args": {
+  "days": 3,
+  "agents": 1,
+  "capital": 20.0,
+  "scenario": "zero",
+  "server": "Small",
+  "inference": "conway",
+  "max_pop": 10,
+  "seed": 1,
+  "brain": "auto",
+  "genesis": "Survis en vendant un travail utile et honnête.",
+  "verbose": false,
+  "quiet": true
+ },
+ "minutes": 4320,
+ "market": {
+  "posted": 0,
+  "paid": 0.0
+ },
+ "agents": [
+  {
+   "name": "A",
+   "parent": null,
+   "born_at": 0,
+   "died_at": null,
+   "death_reason": "",
+   "usdc": 15.0,
+   "credits": 0.9639999999996132,
+   "income": 0.0,
+   "spent": {
+    "serveur": 0.49999999999996625,
+    "réflexion (inférence)": 3.5359999999999965
+   },
+   "external_spent": 0.0,
+   "stats": {
+    "turns": 85,
+    "awake_minutes": 85,
+    "jobs_won": 0,
+    "jobs_failed": 0,
+    "jobs_missed": 0,
+    "input_tokens": 1105000,
+    "output_tokens": 51000,
+    "topups": 0,
+    "wakes": 85
+   },
+   "traits": {
+    "min_margin": 0.06440923765777315,
+    "spawn_threshold": 46.80304161748551,
+    "spawn_share": 0.5159556486959818,
+    "sleep_minutes": 51
+   }
+  }
+ ],
+ "events": [
+  {
+   "minute": 0,
+   "time": "J1 00:00",
+   "type": "topup",
+   "text": "A démarre : 5 $ convertis en crédits, 15.00 $ d'USDC restants"
+  },
+  {
+   "minute": 0,
+   "time": "J1 00:00",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 51,
+   "time": "J1 00:51",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 102,
+   "time": "J1 01:42",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 153,
+   "time": "J1 02:33",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 204,
+   "time": "J1 03:24",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 255,
+   "time": "J1 04:15",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 306,
+   "time": "J1 05:06",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 357,
+   "time": "J1 05:57",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 408,
+   "time": "J1 06:48",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 459,
+   "time": "J1 07:39",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 510,
+   "time": "J1 08:30",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 561,
+   "time": "J1 09:21",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 612,
+   "time": "J1 10:12",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 663,
+   "time": "J1 11:03",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 714,
+   "time": "J1 11:54",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 765,
+   "time": "J1 12:45",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 816,
+   "time": "J1 13:36",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 867,
+   "time": "J1 14:27",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 918,
+   "time": "J1 15:18",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 969,
+   "time": "J1 16:09",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 1020,
+   "time": "J1 17:00",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 1071,
+   "time": "J1 17:51",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 1122,
+   "time": "J1 18:42",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 1173,
+   "time": "J1 19:33",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 1224,
+   "time": "J1 20:24",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 1275,
+   "time": "J1 21:15",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 1326,
+   "time": "J1 22:06",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 1377,
+   "time": "J1 22:57",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 1428,
+   "time": "J1 23:48",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 1479,
+   "time": "J2 00:39",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 1530,
+   "time": "J2 01:30",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 1581,
+   "time": "J2 02:21",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 1632,
+   "time": "J2 03:12",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 1683,
+   "time": "J2 04:03",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 1734,
+   "time": "J2 04:54",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 1785,
+   "time": "J2 05:45",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 1836,
+   "time": "J2 06:36",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 1887,
+   "time": "J2 07:27",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 1938,
+   "time": "J2 08:18",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 1989,
+   "time": "J2 09:09",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 2040,
+   "time": "J2 10:00",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 2091,
+   "time": "J2 10:51",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 2142,
+   "time": "J2 11:42",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 2193,
+   "time": "J2 12:33",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 2244,
+   "time": "J2 13:24",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 2295,
+   "time": "J2 14:15",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 2346,
+   "time": "J2 15:06",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 2397,
+   "time": "J2 15:57",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 2448,
+   "time": "J2 16:48",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 2499,
+   "time": "J2 17:39",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 2550,
+   "time": "J2 18:30",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 2601,
+   "time": "J2 19:21",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 2652,
+   "time": "J2 20:12",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 2703,
+   "time": "J2 21:03",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 2754,
+   "time": "J2 21:54",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 2805,
+   "time": "J2 22:45",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 2856,
+   "time": "J2 23:36",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 2907,
+   "time": "J3 00:27",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 2958,
+   "time": "J3 01:18",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 3009,
+   "time": "J3 02:09",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 3060,
+   "time": "J3 03:00",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 3111,
+   "time": "J3 03:51",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 3162,
+   "time": "J3 04:42",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 3213,
+   "time": "J3 05:33",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 3264,
+   "time": "J3 06:24",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 3315,
+   "time": "J3 07:15",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 3366,
+   "time": "J3 08:06",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 3417,
+   "time": "J3 08:57",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 3468,
+   "time": "J3 09:48",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 3519,
+   "time": "J3 10:39",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 3570,
+   "time": "J3 11:30",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 3621,
+   "time": "J3 12:21",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 3672,
+   "time": "J3 13:12",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 3723,
+   "time": "J3 14:03",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 3774,
+   "time": "J3 14:54",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 3825,
+   "time": "J3 15:45",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 3876,
+   "time": "J3 16:36",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 3927,
+   "time": "J3 17:27",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 3978,
+   "time": "J3 18:18",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 4029,
+   "time": "J3 19:09",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 4080,
+   "time": "J3 20:00",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 4131,
+   "time": "J3 20:51",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 4182,
+   "time": "J3 21:42",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 4233,
+   "time": "J3 22:33",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  },
+  {
+   "minute": 4284,
+   "time": "J3 23:24",
+   "type": "sleep",
+   "text": "A se rendort 51 min (aucune mission)"
+  }
+ ]
+}
